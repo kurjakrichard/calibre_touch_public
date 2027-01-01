@@ -14,6 +14,11 @@ if (toggle && links) {
   });
 }
 
+// The Windows download and PayPal parts, everywhere but on Android (see index.html)
+if (!/Android/i.test(navigator.userAgent)) {
+  document.querySelectorAll('[data-not-android]').forEach((el) => { el.hidden = false; });
+}
+
 // Footer year
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();

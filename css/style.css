@@ -24,6 +24,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 body {
   margin: 0;
@@ -83,6 +84,9 @@ a { color: var(--teal); }
 .btn-primary:hover { background: #ffbb4d; }
 .btn-ghost { border: 2px solid rgba(255,255,255,.5); color: #fff; }
 .btn-ghost:hover { border-color: #fff; }
+/* "See features" steps back when the Windows download is shown before it */
+.hero-actions .btn-primary:not([hidden]) + .btn-primary { background: none; border: 2px solid rgba(255,255,255,.5); color: #fff; transition: transform .15s; }
+.hero-actions .btn-primary:not([hidden]) + .btn-primary:hover { border-color: #fff; }
 
 /* Sections */
 .section { padding: 64px 0; }

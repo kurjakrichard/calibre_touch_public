@@ -18,9 +18,11 @@
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
       <nav id="nav-links" class="nav-links">
         <a href="#features">Features</a>
+        <a href="#download" data-not-android hidden>Download</a>
         <a href="help.html">Help</a>
         <a href="#contact">Contact</a>
         <a href="#privacy">Privacy policy</a>
+        <a href="#support" data-not-android hidden>Support</a>
       </nav>
     </div>
   </header>
@@ -33,6 +35,7 @@
           <h1>We love reading books</h1>
           <p class="lead">Calibre Touch is an e-book reader and standalone library manager designed for touchscreen devices. Browse, search and read your books, keep a reading log, and look after your Calibre-compatible library with a simple, touch-friendly interface.</p>
           <div class="hero-actions">
+            <a class="btn btn-primary" href="#download" data-not-android hidden>Download for Windows</a>
             <a class="btn btn-primary" href="#features">See features</a>
             <a class="btn btn-ghost" href="#privacy">Privacy policy</a>
           </div>
@@ -40,6 +43,17 @@
         <div class="hero-art">
           <img src="assets/logo.png" alt="Calibre Touch logo: an open book with a bird flying in front of a rising sun" width="512" height="512">
         </div>
+      </div>
+    </section>
+
+    <!-- The file name must stay CalibreTouchSetup.exe in every GitHub release. -->
+    <section id="download" class="section section-alt" data-not-android hidden>
+      <div class="container narrow">
+        <h2>Download for Windows</h2>
+        <p>Calibre Touch for Windows is free, with every feature included. It needs 64-bit Windows 10 or 11, and installs without administrator rights.</p>
+        <p><a class="btn btn-primary" href="https://github.com/kurjakrichard/calibre_touch_public/releases/latest/download/CalibreTouchSetup.exe">Download the installer</a></p>
+        <p class="hint">About 17 MB. To update, download the latest installer and run it: your library and settings are kept.</p>
+        <p class="hint">Windows may warn about an unknown publisher, because the installer has no digital signature. If you downloaded it from this page, choose "More info", then "Run anyway".</p>
       </div>
     </section>
 
@@ -126,6 +140,17 @@
       <div class="container narrow">
         <h2>Contact</h2>
         <p>Questions or feedback? Write to <a href="mailto:calibre_touch@outlook.com">calibre_touch@outlook.com</a>.</p>
+      </div>
+    </section>
+
+    <!-- Hidden on Android (js/main.js): the Play Store app's Help opens this
+         site, and Google Play doesn't allow other payment links there. -->
+    <section id="support" class="section section-alt" data-not-android hidden>
+      <div class="container narrow">
+        <h2>Support the app</h2>
+        <p>Calibre Touch for Windows is free. If you enjoy using it, you can support its development with a contribution of any amount.</p>
+        <p><a class="btn btn-primary" href="https://paypal.me/calibretouch" target="_blank" rel="noopener">Support with PayPal</a></p>
+        <p class="hint">Contributions are voluntary and don't unlock any extra features. The payment is handled by PayPal on its own website.</p>
       </div>
     </section>
   </main>
